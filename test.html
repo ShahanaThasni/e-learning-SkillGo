@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Plans</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            font-size: 40px;
+        }
+
+        .pricing-section {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px;
+            flex-wrap: wrap;
+        }
+
+        .plan {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 20px rgb(145, 24, 86);
+            transition: 0.3s;
+        }
+
+        .plan:hover {
+            transform: translateY(-10px);
+        }
+
+        .plan h2 {
+            margin-bottom: 10px;
+            font-size: 26px;
+            color: #222;
+        }
+
+        .price {
+            font-size: 35px;
+            margin: 15px 0;
+            color: rgb(145, 24, 86);
+            font-weight: bold;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+            line-height: 30px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            background: rgb(145, 24, 86);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: rgb(120, 13, 68);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Pricing Plans</h1>
+
+    <div class="pricing-section">
+
+        <!-- Basic Plan -->
+        <div class="plan">
+            <h2>Basic</h2>
+            <div class="price">₹199 / month</div>
+            <ul>
+                <li>✔ 5 Courses Access</li>
+                <li>✔ Email Support</li>
+                <li>✔ Basic Study Materials</li>
+            </ul>
+            <button class="btn">Choose Plan</button>
+        </div>
+
+        <!-- Standard Plan -->
+        <div class="plan">
+            <h2>Standard</h2>
+            <div class="price">₹499 / month</div>
+            <ul>
+                <li>✔ 15 Courses Access</li>
+                <li>✔ Priority Support</li>
+                <li>✔ Download Materials</li>
+            </ul>
+            <button class="btn">Choose Plan</button>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="plan">
+            <h2>Premium</h2>
+            <div class="price">₹999 / month</div>
+            <ul>
+                <li>✔ Unlimited Courses</li>
+                <li>✔ 1-on-1 Mentorship</li>
+                <li>✔ Certificate for All Courses</li>
+            </ul>
+            <button class="btn">Choose Plan</button>
+        </div>
+
+    </div>
+</body>
+</html>
